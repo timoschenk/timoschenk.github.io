@@ -48,13 +48,14 @@ Master students at EUR under my supervision can schedule thesis meetings [here](
 
 ### Work in progress
 
-- Inference in Event Studies with Approximately Parallel Trends (*with N. Harmon and M. Sølvsten*)
+- Approximately Parallel Trends: Event Study Inference under Trend Violations (*with N. Harmon and M. Sølvsten*)
+- Multigenerational Effects of a Temporary Shock (*with G.B. Dahl and A. Gielen*)
 - Policy Evaluation with Trending Data (*with A. Pick*)
   
 ---
 
 ## Scheduled Talks
 
--  Lund University (November 2025)
--  University of Copenhagen (November 2025)
--  EC-squared conference (December 2025)
+-  Maastricht University (October 2026)
+-  Florida State University (virtual, November 2026)
+-  EC-squared conference (December 2026)

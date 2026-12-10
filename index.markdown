@@ -24,7 +24,16 @@ Master students at EUR under my supervision can schedule thesis meetings [here](
 
 ### Working papers
 
-1. [Mediation Analysis in Difference-in-Differences Designs](https://drive.google.com/file/d/130-EkbrX10qEfPcEJa-mZc1i5pk4P94o/view?usp=drive_link){:target="_blank"}  *(honorable mention at the IAAE 2023)*
+1. [Approximately Parallel Trends](https://arxiv.org/abs/2612.15087) (*with Nikolaj A. Harmon and Mikkel Sølvsten*)
+   <details>
+	    <summary>Abstract  </summary>  
+        <small>
+        Canonical event study designs require parallel trends but are also applied when this assumption is hard to defend or pre-trend tests show economically small but significant violations. To rationalize this practice, we reinterpret event studies as function approximation: rather than assuming exact parallel trends, researchers treat the control group's outcome path as a local approximation to the treatment group's counterfactual outcome path. Standard inference is invalid under this interpretation because it ignores uncertainty about the implied approximation error. We develop inference procedures that use pre-treatment data to account for this uncertainty and remain valid when parallel trends hold only approximately. 
+        </small>
+    </details><br>
+
+
+2. [Mediation Analysis in Difference-in-Differences Designs](https://drive.google.com/file/d/130-EkbrX10qEfPcEJa-mZc1i5pk4P94o/view?usp=drive_link){:target="_blank"} 
     <details>
 	    <summary>Abstract  </summary>  
         <small>
@@ -37,7 +46,7 @@ Master students at EUR under my supervision can schedule thesis meetings [here](
         </small>
     </details><br>
 
-2. [Time-Weighted Difference-in-Differences in Short Panels with Common Shocks](./assets/docs/twdid-v2-sep25.pdf){:target="_blank"}
+3. [Time-Weighted Difference-in-Differences in Short Panels with Common Shocks](./assets/docs/twdid-v2-sep25.pdf){:target="_blank"}
     [<small>[previous version]</small>](https://papers.tinbergen.nl/23004.pdf){:target="_blank"}
     <details>
 	    <summary>Abstract</summary>  
@@ -48,14 +57,11 @@ Master students at EUR under my supervision can schedule thesis meetings [here](
 
 ### Work in progress
 
-- Approximately Parallel Trends: Event Study Inference under Trend Violations (*with N. Harmon and M. Sølvsten*)
-- Multigenerational Effects of a Temporary Shock (*with G.B. Dahl and A. Gielen*)
-- Policy Evaluation with Trending Data (*with A. Pick*)
+- Multigenerational Effects of a Temporary Shock (*with Gordon Dahl and Anne Gielen*)
+- Policy Evaluation with Trending Data (*with Andreas Pick*)
   
 ---
 
 ## Scheduled Talks
 
--  Maastricht University (October 2026)
--  Florida State University (virtual, November 2026)
 -  EC-squared conference (December 2026)
